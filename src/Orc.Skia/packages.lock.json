@@ -4,9 +4,9 @@
     "net10.0-windows7.0": {
       "Catel.Analyzers": {
         "type": "Direct",
-        "requested": "[7.0.0-alpha0322, )",
-        "resolved": "7.0.0-alpha0322",
-        "contentHash": "4/PrJ7+VKG3ngtntGdJcI9R5mv4Q9lC3AtO3e25i4OyKwB7t1L7qeVno/g/zO+l/brhW8kQ7O0b9ibCLMGEI2Q=="
+        "requested": "[7.0.0, )",
+        "resolved": "7.0.0",
+        "contentHash": "hVqDMJjomAClNuoDGDxPx/i1aQuKhiPKB+SPsE6Si4cGwSJ6+aHsX/Axtg6lD9yo8UC2FxLDGaLTZcy4wYhUPA=="
       },
       "Catel.Fody": {
         "type": "Direct",
@@ -78,13 +78,13 @@
       },
       "SkiaSharp.Skottie": {
         "type": "Direct",
-        "requested": "[4.151.1, )",
-        "resolved": "4.151.1",
-        "contentHash": "Iy6eMbzSl3uHJ5jmSFecN9XR/xvS9FOgX1dea/91DXrQJL2sAwaLQwXilWwYVQGrFkhJvo57AdqJPI6YX/ZXkQ==",
+        "requested": "[4.159.0, )",
+        "resolved": "4.159.0",
+        "contentHash": "WQ1mOadMQxUfvn4gEsdnib6t9HlhVB6cUKwNTuvbw4Ppirad3uG3Mz15g3qWaHHb8bIrJ+DBqO/kLv2OsSHy/w==",
         "dependencies": {
-          "SkiaSharp": "4.151.1",
-          "SkiaSharp.Resources": "4.151.1",
-          "SkiaSharp.SceneGraph": "4.151.1"
+          "SkiaSharp": "4.159.0",
+          "SkiaSharp.Resources": "4.159.0",
+          "SkiaSharp.SceneGraph": "4.159.0"
         }
       },
       "SkiaSharp.Views.WPF": {
@@ -230,37 +230,37 @@
       },
       "SkiaSharp": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "FNlVsGZ9to3o9pObVqhIZanHjUGOoPb/Zxk5svCSLMJnKwxPKV7sIJrjs9BpB/jF3j9OdsaMOb4cfwSJbjueSw==",
+        "resolved": "4.159.0",
+        "contentHash": "8vtRQYuOVdK9PzZ4R9bdyc9JCDclakO1JmMMSR90ODDaLnPRd1+7R3nAjCNWMIBJfsmPZ9hJNK356o3TETE6RQ==",
         "dependencies": {
-          "SkiaSharp.NativeAssets.Win32": "4.151.1",
-          "SkiaSharp.NativeAssets.macOS": "4.151.1"
+          "SkiaSharp.NativeAssets.Win32": "4.159.0",
+          "SkiaSharp.NativeAssets.macOS": "4.159.0"
         }
       },
       "SkiaSharp.NativeAssets.macOS": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "nLXwdhi0oB7pqqNLbSOLX+FIZQOMAU/yFPspzcDTJjTmPbMWyp0JWyeVj8sFJ/cweurEfT0J/lvfgdXX2EFHXA=="
+        "resolved": "4.159.0",
+        "contentHash": "s3n/xJPxbEFISW9bd+MJFtzpMxuKkF5LLEeFPQndhaC3m2FmAAJ9mvmpPBecCdzQc/r9GOv1eYgwSkd41vimVw=="
       },
       "SkiaSharp.NativeAssets.Win32": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "G+nln30ZX2ZuhH+ungf6x/QMXCje38KTS0VTfQeMyeY8uyMBmsZwFz2D30ZxUjZqsVbEIcaC2bsYF65876s4Yg=="
+        "resolved": "4.159.0",
+        "contentHash": "CaXGpYyLv7z3NDnZXmT2p+NeDJXFhjmcunNH9Q0rYS98iRYF2cNNK44YoF63oVYarFSNJzIPE+IyobGHG3TzsA=="
       },
       "SkiaSharp.Resources": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "rBClAautvwKMHgKLA6oDlJ0QGBud39fLeU7OhTDhy7Xcem1ZA1gXU/QfTG5QR9o6eWhVUBAhnUc87eAwiT47VA==",
+        "resolved": "4.159.0",
+        "contentHash": "FOnLFV96XYlx0oo7JTfx3v9qnL4ZAREdmCI8sL4MjcV75u7y8W1V9sqDY9bXVx3wc7uLfCzz8Hxa2yWY+ykP2A==",
         "dependencies": {
-          "SkiaSharp": "4.151.1"
+          "SkiaSharp": "4.159.0"
         }
       },
       "SkiaSharp.SceneGraph": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "/hZgpU1vsj32i5sWj11EeuRzcyfCBV6UhRLltVIE/Qe1g4KRum37fMBSPPe1/r28natNHAZxbZ3GE60XAKMZAQ==",
+        "resolved": "4.159.0",
+        "contentHash": "kfQ37ql34uLjlbuD5sCRjAtCVOrL2rRay+Vh7LhlZX52A+nIAwT0lfiTOOPDLp1YEV6X2rGGANc3xOEqxD41lw==",
         "dependencies": {
-          "SkiaSharp": "4.151.1"
+          "SkiaSharp": "4.159.0"
         }
       },
       "SkiaSharp.Views.Desktop.Common": {
@@ -280,9 +280,9 @@
     "net11.0-windows7.0": {
       "Catel.Analyzers": {
         "type": "Direct",
-        "requested": "[7.0.0-alpha0322, )",
-        "resolved": "7.0.0-alpha0322",
-        "contentHash": "4/PrJ7+VKG3ngtntGdJcI9R5mv4Q9lC3AtO3e25i4OyKwB7t1L7qeVno/g/zO+l/brhW8kQ7O0b9ibCLMGEI2Q=="
+        "requested": "[7.0.0, )",
+        "resolved": "7.0.0",
+        "contentHash": "hVqDMJjomAClNuoDGDxPx/i1aQuKhiPKB+SPsE6Si4cGwSJ6+aHsX/Axtg6lD9yo8UC2FxLDGaLTZcy4wYhUPA=="
       },
       "Catel.Fody": {
         "type": "Direct",
@@ -353,13 +353,13 @@
       },
       "SkiaSharp.Skottie": {
         "type": "Direct",
-        "requested": "[4.151.1, )",
-        "resolved": "4.151.1",
-        "contentHash": "Iy6eMbzSl3uHJ5jmSFecN9XR/xvS9FOgX1dea/91DXrQJL2sAwaLQwXilWwYVQGrFkhJvo57AdqJPI6YX/ZXkQ==",
+        "requested": "[4.159.0, )",
+        "resolved": "4.159.0",
+        "contentHash": "WQ1mOadMQxUfvn4gEsdnib6t9HlhVB6cUKwNTuvbw4Ppirad3uG3Mz15g3qWaHHb8bIrJ+DBqO/kLv2OsSHy/w==",
         "dependencies": {
-          "SkiaSharp": "4.151.1",
-          "SkiaSharp.Resources": "4.151.1",
-          "SkiaSharp.SceneGraph": "4.151.1"
+          "SkiaSharp": "4.159.0",
+          "SkiaSharp.Resources": "4.159.0",
+          "SkiaSharp.SceneGraph": "4.159.0"
         }
       },
       "SkiaSharp.Views.WPF": {
@@ -456,37 +456,37 @@
       },
       "SkiaSharp": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "FNlVsGZ9to3o9pObVqhIZanHjUGOoPb/Zxk5svCSLMJnKwxPKV7sIJrjs9BpB/jF3j9OdsaMOb4cfwSJbjueSw==",
+        "resolved": "4.159.0",
+        "contentHash": "8vtRQYuOVdK9PzZ4R9bdyc9JCDclakO1JmMMSR90ODDaLnPRd1+7R3nAjCNWMIBJfsmPZ9hJNK356o3TETE6RQ==",
         "dependencies": {
-          "SkiaSharp.NativeAssets.Win32": "4.151.1",
-          "SkiaSharp.NativeAssets.macOS": "4.151.1"
+          "SkiaSharp.NativeAssets.Win32": "4.159.0",
+          "SkiaSharp.NativeAssets.macOS": "4.159.0"
         }
       },
       "SkiaSharp.NativeAssets.macOS": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "nLXwdhi0oB7pqqNLbSOLX+FIZQOMAU/yFPspzcDTJjTmPbMWyp0JWyeVj8sFJ/cweurEfT0J/lvfgdXX2EFHXA=="
+        "resolved": "4.159.0",
+        "contentHash": "s3n/xJPxbEFISW9bd+MJFtzpMxuKkF5LLEeFPQndhaC3m2FmAAJ9mvmpPBecCdzQc/r9GOv1eYgwSkd41vimVw=="
       },
       "SkiaSharp.NativeAssets.Win32": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "G+nln30ZX2ZuhH+ungf6x/QMXCje38KTS0VTfQeMyeY8uyMBmsZwFz2D30ZxUjZqsVbEIcaC2bsYF65876s4Yg=="
+        "resolved": "4.159.0",
+        "contentHash": "CaXGpYyLv7z3NDnZXmT2p+NeDJXFhjmcunNH9Q0rYS98iRYF2cNNK44YoF63oVYarFSNJzIPE+IyobGHG3TzsA=="
       },
       "SkiaSharp.Resources": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "rBClAautvwKMHgKLA6oDlJ0QGBud39fLeU7OhTDhy7Xcem1ZA1gXU/QfTG5QR9o6eWhVUBAhnUc87eAwiT47VA==",
+        "resolved": "4.159.0",
+        "contentHash": "FOnLFV96XYlx0oo7JTfx3v9qnL4ZAREdmCI8sL4MjcV75u7y8W1V9sqDY9bXVx3wc7uLfCzz8Hxa2yWY+ykP2A==",
         "dependencies": {
-          "SkiaSharp": "4.151.1"
+          "SkiaSharp": "4.159.0"
         }
       },
       "SkiaSharp.SceneGraph": {
         "type": "Transitive",
-        "resolved": "4.151.1",
-        "contentHash": "/hZgpU1vsj32i5sWj11EeuRzcyfCBV6UhRLltVIE/Qe1g4KRum37fMBSPPe1/r28natNHAZxbZ3GE60XAKMZAQ==",
+        "resolved": "4.159.0",
+        "contentHash": "kfQ37ql34uLjlbuD5sCRjAtCVOrL2rRay+Vh7LhlZX52A+nIAwT0lfiTOOPDLp1YEV6X2rGGANc3xOEqxD41lw==",
         "dependencies": {
-          "SkiaSharp": "4.151.1"
+          "SkiaSharp": "4.159.0"
         }
       },
       "SkiaSharp.Views.Desktop.Common": {
