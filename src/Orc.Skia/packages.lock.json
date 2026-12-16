@@ -4,9 +4,9 @@
     "net10.0-windows7.0": {
       "Catel.Analyzers": {
         "type": "Direct",
-        "requested": "[7.0.0-alpha0322, )",
-        "resolved": "7.0.0-alpha0322",
-        "contentHash": "4/PrJ7+VKG3ngtntGdJcI9R5mv4Q9lC3AtO3e25i4OyKwB7t1L7qeVno/g/zO+l/brhW8kQ7O0b9ibCLMGEI2Q=="
+        "requested": "[7.0.0, )",
+        "resolved": "7.0.0",
+        "contentHash": "hVqDMJjomAClNuoDGDxPx/i1aQuKhiPKB+SPsE6Si4cGwSJ6+aHsX/Axtg6lD9yo8UC2FxLDGaLTZcy4wYhUPA=="
       },
       "Catel.Fody": {
         "type": "Direct",
@@ -30,9 +30,9 @@
       },
       "Catel.SourceGenerators": {
         "type": "Direct",
-        "requested": "[7.1.0, )",
-        "resolved": "7.1.0",
-        "contentHash": "cwXvu4BLifmJpHHKPn0ZVfiy5oGJwrZ4Xwdv6zki4fK/Mr+sMN67Oj2LHC2j4ylOjwhTS7djiQy6oI58DY1CFw=="
+        "requested": "[7.2.0, )",
+        "resolved": "7.2.0",
+        "contentHash": "0UnIVF04JvrlNkSf+3+a8TruzmAf5WSuDcJgo/m9OdLRgsjVA9UO0g9kAxphZ3Nf0sODPp2kMTVY6h3WDQ975A=="
       },
       "CatenaLogic.Analyzers": {
         "type": "Direct",
@@ -280,9 +280,9 @@
     "net11.0-windows7.0": {
       "Catel.Analyzers": {
         "type": "Direct",
-        "requested": "[7.0.0-alpha0322, )",
-        "resolved": "7.0.0-alpha0322",
-        "contentHash": "4/PrJ7+VKG3ngtntGdJcI9R5mv4Q9lC3AtO3e25i4OyKwB7t1L7qeVno/g/zO+l/brhW8kQ7O0b9ibCLMGEI2Q=="
+        "requested": "[7.0.0, )",
+        "resolved": "7.0.0",
+        "contentHash": "hVqDMJjomAClNuoDGDxPx/i1aQuKhiPKB+SPsE6Si4cGwSJ6+aHsX/Axtg6lD9yo8UC2FxLDGaLTZcy4wYhUPA=="
       },
       "Catel.Fody": {
         "type": "Direct",
@@ -305,9 +305,9 @@
       },
       "Catel.SourceGenerators": {
         "type": "Direct",
-        "requested": "[7.1.0, )",
-        "resolved": "7.1.0",
-        "contentHash": "cwXvu4BLifmJpHHKPn0ZVfiy5oGJwrZ4Xwdv6zki4fK/Mr+sMN67Oj2LHC2j4ylOjwhTS7djiQy6oI58DY1CFw=="
+        "requested": "[7.2.0, )",
+        "resolved": "7.2.0",
+        "contentHash": "0UnIVF04JvrlNkSf+3+a8TruzmAf5WSuDcJgo/m9OdLRgsjVA9UO0g9kAxphZ3Nf0sODPp2kMTVY6h3WDQ975A=="
       },
       "CatenaLogic.Analyzers": {
         "type": "Direct",
