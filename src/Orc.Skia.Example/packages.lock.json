@@ -86,9 +86,9 @@
       },
       "NUnit.Analyzers": {
         "type": "Direct",
-        "requested": "[4.15.0, )",
-        "resolved": "4.15.0",
-        "contentHash": "WbZpZI/gmrmTcb8JnP8poJBD4V6hJs2RRIQAmNxQ763t7RktZ/d6xxuU08XAd4K6SpnF0Bm02ADqL2wZ0CNIQA=="
+        "requested": "[4.16.0, )",
+        "resolved": "4.16.0",
+        "contentHash": "W37h4t13kyjHm6xT3+WeH5jA2jnD+HC/pX0z64LrnR6rkxSqK8L/CscS4GGvlM6Mvsq4XWHhYSriY/qLOGFHFQ=="
       },
       "Orc.Controls": {
         "type": "Direct",
